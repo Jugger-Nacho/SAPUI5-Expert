@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>From Zero To Hero</title>
+
+    <!-- data-sap-ui-logLevel controla el nivel de detalle de los logs (ERROR = solo avisos importantes) -->
+    <script id="sap-ui-bootstrap"
+      src="https://sapui5.hana.ondemand.com/resources/sap-ui-core.js"
+      data-sap-ui-theme="sap_belize"
+      data-sap-ui-async="true"
+      data-sap-ui-compatVersion="edge"
+      data-sap-ui-libs="sap.m"
+      data-sap-ui-resourceroots='{"com.logaligroup.INVOICES": "./"}'
+      data-sap-ui-oninit="module:sap/ui/core/ComponentSupport"
+      data-sap-ui-frameOptions="trusted"
+      data-sap-ui-logLevel="ERROR">
+    </script>
+  </head>
+
+  <body id="content" class="sapUiBody">
+    <div data-sap-ui-component data-name="com.logaligroup.INVOICES" data-id="container" data-settings='{"id":"INVOICES"}'></div>
+  </body>
+</html>
+

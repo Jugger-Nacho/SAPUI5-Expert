@@ -1,0 +1,11 @@
+<mvc:View 
+    controllerName="com.logaligroup.INVOICES.controller.App" 
+    xmlns="sap.m" 
+    xmlns:mvc="sap.ui.core.mvc">
+    
+    <Button id="Button" text="{i18n>showHelloButtonText}" press=".onShowHello"></Button>
+    <Input id="Recipient" value="{/recipient/name}"
+            description="Hello {/recipient/name}"
+            valueLiveUpdate="true"
+            width="60%"></Input>
+</mvc:View>
